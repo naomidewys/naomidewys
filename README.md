@@ -1,16 +1,26 @@
-## Hi there 👋
-
-<!--
-**naomidewys/naomidewys** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<h1>Hello world👋</h1>
+<p>
+  She/her | Australia
+  <br>
+  <i>I'm learning to code through self-paced online workshops.</i>
+  <br>
+<hr>
+  <p>✅<strong>COMPLETED COURSES:</strong></p>
+  <p>
+    <strong><a href="https://shecodes.io" target="_blank">SHECODES.IO</a></strong>
+    <br>
+    ✨SheCodes Basic
+    <br>
+    ✨SheCodes Plus
+    <br>
+    ✨SheCodes Responsive
+    <br>
+    ✨SheCodes React
+  </p>
+  <p>⏳<strong>CURRENTLY WORKING ON:</strong></p>
+  <p><strong>THE APP BREWERY</strong>
+  <br>
+  ✨<a href="https://www.udemy.com/course/the-complete-web-development-bootcamp/" target="_blank">The Complete Full-Stack Web Development Bootcamp</a>
+  <br>
+  ✨<a href="https://www.udemy.com/course/100-days-of-code/" target="_blank">100 Days of Code: The Complete Python Pro Bootcamp</a>
+  </p>
